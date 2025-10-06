@@ -1,0 +1,19 @@
+{
+  "headers": {
+    "/**": {
+      "Content-Type": "application/wasm"
+    },
+    "/*.wasm": {
+      "Content-Type": "application/wasm"
+    },
+    "/*.js": {
+      "Content-Type": "application/javascript" 
+    }
+  },
+  "rewrites": [
+    {
+      "source": "**",
+      "destination": "/index.html"
+    }
+  ]
+}
